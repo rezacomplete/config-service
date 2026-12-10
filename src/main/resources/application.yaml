@@ -13,3 +13,15 @@ spring:
 
 server:
   port: 8888
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always
+      show-components: always
+      probes:
+        enabled: true
